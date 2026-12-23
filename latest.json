@@ -1,18 +1,18 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "notes": "Download straight from the lists in Browse: tap the arrow on a video, or hold it to pick the quality.",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "notes": "New app icon: the video ghost.",
   "minSdk": 26,
   "apks": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.2-arm64-v8a.apk",
-      "sha256": "31d81afea478dcc4acf8a8ed6944b93f1fb5820527a4fde0a29860e3da009be0",
-      "size": 72173603
+      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.3-arm64-v8a.apk",
+      "sha256": "141abe3c904225214d8417d779223315ad67ecef390967930d68481b8f2efd11",
+      "size": 72174699
     },
     "armeabi-v7a": {
-      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.2-armeabi-v7a.apk",
-      "sha256": "a1965f2806974d5c8e0d8bbdd543d76f3be6bb48c4aa563828e6eb589953b26a",
-      "size": 65519875
+      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.3-armeabi-v7a.apk",
+      "sha256": "0e134dc46adea59d4bf2185989965d5fb826ee08e8e823a46d73dadcf123a512",
+      "size": 65520971
     }
   }
 }
