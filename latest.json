@@ -1,18 +1,18 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "notes": "New app icon: the video ghost.",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "notes": "Sign in to YouTube from Browse. No more Shorts. Settings is in the bottom bar. The download arrow in Browse sits next to the title, clear of autoplaying previews.",
   "minSdk": 26,
   "apks": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.3-arm64-v8a.apk",
-      "sha256": "141abe3c904225214d8417d779223315ad67ecef390967930d68481b8f2efd11",
-      "size": 72174699
+      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.4-arm64-v8a.apk",
+      "sha256": "795757179de4171d4dda9a1f8125770364a0756bf2c47d2c45d6c9e1e2bd7dbc",
+      "size": 72186307
     },
     "armeabi-v7a": {
-      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.3-armeabi-v7a.apk",
-      "sha256": "0e134dc46adea59d4bf2185989965d5fb826ee08e8e823a46d73dadcf123a512",
-      "size": 65520971
+      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.4-armeabi-v7a.apk",
+      "sha256": "bcd2343ea6d4fe553f317e0b0fe6e8fffdbf59fc5cd6912bacf88612b5166584",
+      "size": 65532579
     }
   }
 }
