@@ -1,18 +1,18 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "notes": "Downloads start faster, and TubeShelf can now update itself.",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "notes": "Download straight from the lists in Browse: tap the arrow on a video, or hold it to pick the quality.",
   "minSdk": 26,
   "apks": {
     "arm64-v8a": {
-      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.1-arm64-v8a.apk",
-      "sha256": "b12597a752ea0fbcdc4d621b0993feaef24541cb79978e07c380d4b1dec87939",
-      "size": 72153929
+      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.2-arm64-v8a.apk",
+      "sha256": "31d81afea478dcc4acf8a8ed6944b93f1fb5820527a4fde0a29860e3da009be0",
+      "size": 72173603
     },
     "armeabi-v7a": {
-      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.1-armeabi-v7a.apk",
-      "sha256": "3e6c8a0cbdcd7d5d6891e35ee3b67e5b54f686ce5cb6c1eb7902736c5013dd83",
-      "size": 65500201
+      "url": "https://raw.githubusercontent.com/gtowizard2-byte/tubeshelf-app/main/TubeShelf-1.2-armeabi-v7a.apk",
+      "sha256": "a1965f2806974d5c8e0d8bbdd543d76f3be6bb48c4aa563828e6eb589953b26a",
+      "size": 65519875
     }
   }
 }
